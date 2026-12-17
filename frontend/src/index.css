@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background: radial-gradient(circle at 22% 15%, rgba(124, 92, 255, 0.18), transparent 42%),
+                radial-gradient(circle at 82% 78%, rgba(79, 70, 229, 0.16), transparent 45%),
+                #080710;
+    min-height: 100vh;
+  }
+}
+
+.glass-panel {
+  background: rgba(19, 17, 34, 0.62);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(28, 25, 50, 0.72), rgba(15, 13, 28, 0.78));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(149, 128, 255, 0.42);
+  box-shadow: 0 12px 35px rgba(124, 92, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.active-pill {
+  background: linear-gradient(90deg, rgba(124, 92, 255, 0.35), rgba(79, 70, 229, 0.18));
+  border: 1px solid rgba(167, 139, 250, 0.45);
+  box-shadow: 0 0 24px rgba(124, 92, 255, 0.32);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(10, 9, 20, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 92, 255, 0.35);
+  border-radius: 9999px;
+}
